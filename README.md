@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/majiahao-gif/Comet-Life"><img src="./assets/comet.svg" width="390" alt="Comet-Life · 澜序，多跳检索与证据核验"></a>
+  <a href="https://github.com/majiahao-gif/lanxu"><img src="./assets/澜序.svg" width="390" alt="澜序 · 多跳检索与证据核验"></a>
   &nbsp;
-  <a href="https://github.com/majiahao-gif/fastapi-hmdp-redis"><img src="./assets/voucher.svg" width="390" alt="fastapi-hmdp-redis · 券单助手，优惠与并发领券"></a>
+  <a href="https://github.com/majiahao-gif/quandan-zhushou"><img src="./assets/券单助手.svg" width="390" alt="券单助手 · 优惠试算与并发领券"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/majiahao-gif/Comet-Life/blob/main/api/demo.py">查看核验示例</a>　·　
-  <a href="https://github.com/majiahao-gif/fastapi-hmdp-redis/blob/main/demo.py">查看试算示例</a>
+  <a href="https://github.com/majiahao-gif/lanxu/blob/main/api/demo.py">查看核验示例</a>　·　
+  <a href="https://github.com/majiahao-gif/quandan-zhushou/blob/main/demo.py">查看试算示例</a>
 </p>
 
 <p align="center"><img src="./assets/hills.svg" width="100%" alt="夜幕下的山丘与小猫"></p>
